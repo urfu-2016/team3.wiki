@@ -6,7 +6,7 @@
  * `cd team3`
  * `npm i`
  * `npm run dev` (запускается `webpack watcher` и сервер `nodemon`)
- * `npm start` (то же, что и `node .`)
+ * `npm run build && npm start` (`npm start == node .`)
  * Приложение определяет режим запуска *production/development* на основе переменной окружения `NODE_ENV`. Причем значение **всегда** сравнивается с `'production'`.
 
 ## Работа с Heroku
