@@ -9,7 +9,7 @@
 | `npm run dev` | Запуск сервера в режиме разработки |
 | `npm run dev:watch` | Запуск `webpack watcher` |
 | `npm run dev:server` | Запуск `nodemon` |
-| `npm run clean` | Очистка рабочей директории от модулей `npm` и автогенерируемого контента |
+| `npm run clean` | Очистка *node_modules* и автогенерируемого контента |
 | `npm run clean:public` | Удаление папки *public* |
 | `npm run clean:modules` | Удаление папки *node_modules* |
 | `npm run deploy:surge` | Деплой статики в *Surge* |
